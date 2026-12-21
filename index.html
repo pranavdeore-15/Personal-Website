@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pranav Prakash Deore — Computer Science Engineer & UI/UX Designer</title>
+  <meta
+    name="description"
+    content="Portfolio of Pranav Prakash Deore — B.Tech CSE student (CGPA 9.0/10) in Nagpur, India. Combining Java, SQL/DBMS engineering with thoughtful UI/UX design."
+  />
+  <meta property="og:title" content="Pranav Prakash Deore — Software Engineer & UI/UX Designer" />
+  <meta
+    property="og:description"
+    content="Building digital products that look sharp and run smooth. Explore projects in ML ensembles, relational database design, and responsive frontend craft."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#F5F3EE" id="meta-theme-color" />
+
+  <!-- Minimal inline SVG monogram favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23121210'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-weight='700' font-size='26' fill='%23F5F3EE'%3EPD%3C/text%3E%3Ccircle cx='50' cy='15' r='5' fill='%232563EB'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('pd-theme');
+        var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.getElementById('meta-theme-color');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0D0E11' : '#F5F3EE');
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Reading progress hairline -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Pranav Prakash Deore Home">
+        <span class="brand-mark" aria-hidden="true">
+          <span>PD</span>
+          <i class="brand-dot"></i>
+        </span>
+        <span class="brand-text">
+          <strong>Pranav Deore</strong>
+          <small class="status-inline">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            Open to opportunities
+          </small>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Switch color theme"
+          title="Toggle light/dark mode"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="btn btn-outline btn-sm" data-open-resume>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>Resume</span>
+        </button>
+
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Panel -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <button type="button" class="btn btn-primary mobile-resume-btn" data-open-resume>
+          View & Print Resume
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE · CGPA 9.0/10 · Nagpur, India</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building digital products that
+            <span class="serif-accent">look sharp</span>
+            &amp; run smooth.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Pranav Prakash Deore</strong> — a Computer Science Engineering student at
+            G.H. Raisoni College of Engineering combining strong foundations in
+            <strong>Java</strong> and <strong>relational databases</strong> with a keen eye for
+            <strong>UI/UX design</strong>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Explore Selected Work</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          </div>
+
+          <div class="social-row" aria-label="Social media and contact links">
+            <span class="social-label">Connect</span>
+            <a
+              href="https://www.linkedin.com/in/pranavdeore/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon is-linkedin"
+              aria-label="LinkedIn — Pranav Prakash Deore"
+              title="LinkedIn"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+            </a>
+            <a
+              href="https://github.com/pranavdeore-15"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon is-github"
+              aria-label="GitHub — pranavdeore-15"
+              title="GitHub"
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+            </a>
+            <a
+              href="https://www.instagram.com/pranavdeore_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-icon is-instagram"
+              aria-label="Instagram — @pranavdeore_"
+              title="Instagram (@pranavdeore_)"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+            <button
+              type="button"
+              class="social-icon is-email"
+              data-copy="pranavdeore151104@gmail.com"
+              data-copy-label="Email copied: pranavdeore151104@gmail.com"
+              aria-label="Copy email address"
+              title="Copy email (pranavdeore151104@gmail.com)"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </button>
+            <a
+              href="tel:+919028190410"
+              class="social-icon is-phone"
+              aria-label="Call +91 90281 90410"
+              title="Call +91 90281 90410"
+            >
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait Showcase Card -->
+        <aside class="hero-portrait reveal" aria-label="Portrait of Pranav Prakash Deore">
+          <div class="portrait-frame-wrap">
+            <div class="portrait-accent-plate" aria-hidden="true"></div>
+            <div class="portrait-card">
+              <div class="portrait-media">
+                <img
+                  src="assets/pranav-portrait.jpg"
+                  alt="Pranav Prakash Deore — Computer Science Engineering student and UI/UX designer"
+                  width="1024"
+                  height="1024"
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="portrait-meta">
+                <div>
+                  <strong>Pranav Prakash Deore</strong>
+                  <span>B.Tech CSE · GHRCE Nagpur</span>
+                </div>
+                <span class="portrait-status">
+                  <span class="pulse-dot" aria-hidden="true"></span>
+                  9.0 CGPA
+                </span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Key Highlights Strip -->
+    <section class="highlights-strip" aria-label="Key academic and technical highlights">
+      <div class="container metrics-grid">
+        <div class="metric-item reveal">
+          <div class="metric-value">9.0<span>/10</span></div>
+          <div class="metric-label">B.Tech CSE CGPA · GHRCE Nagpur</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">6<span>+</span></div>
+          <div class="metric-label">Normalized relational tables in SQL</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">0.975<span>R²</span></div>
+          <div class="metric-label">Final-Year Hybrid Ensemble test score</div>
+        </div>
+        <div class="metric-item reveal">
+          <div class="metric-value">4<span>wks</span></div>
+          <div class="metric-label">CodSoft web development internship</div>
+        </div>
+      </div>
+
+      <!-- Infinite Skill Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Java</span><i class="sep">✦</i>
+          <span>SQL</span><i class="sep">✦</i>
+          <span>PostgreSQL</span><i class="sep">✦</i>
+          <span>MySQL</span><i class="sep">✦</i>
+          <span>DBMS</span><i class="sep">✦</i>
+          <span>OOPs</span><i class="sep">✦</i>
+          <span>DSA</span><i class="sep">✦</i>
+          <span>HTML5</span><i class="sep">✦</i>
+          <span>CSS3</span><i class="sep">✦</i>
+          <span>Responsive Design</span><i class="sep">✦</i>
+          <span>Media Queries</span><i class="sep">✦</i>
+          <span>Figma</span><i class="sep">✦</i>
+          <span>Wireframing</span><i class="sep">✦</i>
+          <span>User Research</span><i class="sep">✦</i>
+          <span>Prototyping</span><i class="sep">✦</i>
+          <span>SHAP &amp; LIME</span><i class="sep">✦</i>
+          <!-- Duplicate track for seamless loop -->
+          <span>Java</span><i class="sep">✦</i>
+          <span>SQL</span><i class="sep">✦</i>
+          <span>PostgreSQL</span><i class="sep">✦</i>
+          <span>MySQL</span><i class="sep">✦</i>
+          <span>DBMS</span><i class="sep">✦</i>
+          <span>OOPs</span><i class="sep">✦</i>
+          <span>DSA</span><i class="sep">✦</i>
+          <span>HTML5</span><i class="sep">✦</i>
+          <span>CSS3</span><i class="sep">✦</i>
+          <span>Responsive Design</span><i class="sep">✦</i>
+          <span>Media Queries</span><i class="sep">✦</i>
+          <span>Figma</span><i class="sep">✦</i>
+          <span>Wireframing</span><i class="sep">✦</i>
+          <span>User Research</span><i class="sep">✦</i>
+          <span>Prototyping</span><i class="sep">✦</i>
+          <span>SHAP &amp; LIME</span><i class="sep">✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">01 — About</span>
+          <h2 class="section-title">
+            Where structured engineering meets
+            <span class="serif-accent">thoughtful design.</span>
+          </h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="lead-p">
+              I’m an adaptable engineering student passionate about building digital products that
+              look great and run smoothly — from well-normalized relational schemas under the hood
+              to intuitive, responsive interfaces on screen.
+            </p>
+            <p>
+              Currently pursuing my <strong>B.Tech in Computer Science Engineering</strong> at
+              <strong>G.H. Raisoni College of Engineering, Nagpur</strong> (maintaining a
+              <strong>9.0/10 CGPA</strong>), I enjoy tackling problems across Java, SQL/DBMS,
+              frontend craftsmanship, and Figma prototyping. I’m eager to solve complex software
+              challenges and grow within a collaborative, fast-paced corporate workspace.
+            </p>
+
+            <div class="dossier-grid">
+              <div class="dossier-item">
+                <small>Based in</small>
+                <strong>Nagpur, Maharashtra, India</strong>
+              </div>
+              <div class="dossier-item">
+                <small>Local Time (IST)</small>
+                <strong class="mono" id="nagpur-clock">--:--:-- IST</strong>
+              </div>
+              <div class="dossier-item">
+                <small>Core Intersection</small>
+                <strong>Java · SQL · UI/UX Design</strong>
+              </div>
+              <div class="dossier-item">
+                <small>Status</small>
+                <strong>Open to Internships &amp; Entry-Level Roles</strong>
+              </div>
+            </div>
+          </div>
+
+          <!-- 4 Soft Skill Pillar Cards -->
+          <div class="pillars-grid reveal">
+            <article class="pillar-card">
+              <span class="pillar-num">01</span>
+              <h3>Analytical Problem-Solving</h3>
+              <p>Breaking complex requirements into clean algorithms, relational schemas, and testable logic.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">02</span>
+              <h3>Effective Communication</h3>
+              <p>Clear verbal and written collaboration across technical specs, user flows, and team reviews.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">03</span>
+              <h3>Attention to Detail</h3>
+              <p>Structural accuracy — from strict PK/FK database constraints to pixel-balanced responsive grids.</p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-num">04</span>
+              <h3>Agile Adaptability</h3>
+              <p>Fast learner comfortable moving across ML pipelines, SQL optimization, and frontend delivery.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index">02 — Selected Projects</span>
+            <h2 class="section-title">
+              Engineering <span class="serif-accent">case studies</span>
+            </h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-pill is-active" data-filter="all">
+              All <span>(3)</span>
+            </button>
+            <button type="button" class="filter-pill" data-filter="ml">
+              ML &amp; Data
+            </button>
+            <button type="button" class="filter-pill" data-filter="db">
+              Database / SQL
+            </button>
+            <button type="button" class="filter-pill" data-filter="frontend">
+              Frontend &amp; UI/UX
+            </button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Crop Harvest -->
+          <article class="project-card reveal" data-category="ml" data-project-id="crop-harvest">
+            <div class="project-media">
+              <img
+                src="assets/crop-harvest.jpg"
+                alt="Minimalist architectural contour illustration representing Crop Harvest Estimation using Hybrid Ensemble"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <span class="project-badge">ML &amp; Explainable AI</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">PROJECT 01</span>
+                <span>Weighted Ensemble</span>
+              </div>
+              <h3>Crop Harvest Estimation using Hybrid Ensemble</h3>
+              <p>
+                Built an agricultural yield prediction model blending Linear Regression, Random
+                Forest, and XGBoost with weighted ensemble learning — interpreted using SHAP and
+                LIME for transparent, explainable predictions.
+              </p>
+              <div class="tag-list">
+                <span>Linear Regression</span>
+                <span>Random Forest</span>
+                <span>XGBoost</span>
+                <span>SHAP &amp; LIME</span>
+                <span>Feature Engineering</span>
+              </div>
+              <div class="project-footer">
+                <span class="metric-note">R² 0.9751 · MAE 0.1547 t/ha</span>
+                <div class="project-footer-actions">
+                  <a
+                    href="https://github.com/pranavdeore-15/Final-Year-Project"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="repo-link"
+                    aria-label="View Crop Harvest Estimation on GitHub"
+                  >
+                    GitHub ↗
+                  </a>
+                  <button type="button" class="text-btn" data-open-project="crop-harvest">
+                    Inspect Case Study
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Hotel Management System -->
+          <article class="project-card reveal" data-category="db" data-project-id="hotel-dbms">
+            <div class="project-media">
+              <img
+                src="assets/hotel-dbms.jpg"
+                alt="Isometric architectural grid illustration representing Hotel Management System relational database schema"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <span class="project-badge">Relational Database &amp; SQL</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">PROJECT 02</span>
+                <span>6+ Normalized Tables</span>
+              </div>
+              <h3>Hotel Management System</h3>
+              <p>
+                Designed a normalized relational database schema covering room allocations, guest
+                bookings, billing transactions, and staff scheduling with strict PK/FK constraints,
+                cascading rules, and custom indexes.
+              </p>
+              <div class="tag-list">
+                <span>PostgreSQL</span>
+                <span>MySQL</span>
+                <span>ER Modeling</span>
+                <span>Multi-Table JOINs</span>
+                <span>Indexing</span>
+              </div>
+              <div class="project-footer">
+                <span class="metric-note">Includes interactive ER schema &amp; SQL</span>
+                <button type="button" class="text-btn" data-open-project="hotel-dbms">
+                  Inspect Case Study
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Personal Portfolio Website -->
+          <article class="project-card reveal" data-category="frontend" data-project-id="portfolio-ux">
+            <div class="project-media">
+              <img
+                src="assets/portfolio-ux.jpg"
+                alt="Minimalist UI/UX wireframe flatlay showing desktop, tablet, and mobile responsive viewport layouts"
+                loading="lazy"
+                width="1280"
+                height="720"
+              />
+              <span class="project-badge">Frontend &amp; UI/UX</span>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="mono">PROJECT 03</span>
+                <span>Responsive System</span>
+              </div>
+              <h3>Personal Portfolio Website</h3>
+              <p>
+                Designed and built a responsive personal portfolio in HTML5 and CSS3 with custom
+                media queries and user-centric UI/UX layouts engineered for smooth discovery across
+                mobile, tablet, and desktop viewports.
+              </p>
+              <div class="tag-list">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>Media Queries</span>
+                <span>Figma</span>
+                <span>UI/UX Design</span>
+              </div>
+              <div class="project-footer">
+                <span class="metric-note">Interactive viewport switcher</span>
+                <div class="project-footer-actions">
+                  <a
+                    href="https://github.com/pranavdeore-15/CODSOFT-Task-1"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="repo-link"
+                    aria-label="View Personal Portfolio source on GitHub"
+                  >
+                    GitHub ↗
+                  </a>
+                  <button type="button" class="text-btn" data-open-project="portfolio-ux">
+                    Inspect Case Study
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <line x1="5" y1="12" x2="19" y2="12"></line>
+                      <polyline points="12 5 19 12 12 19"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">03 — Experience</span>
+          <h2 class="section-title">
+            Practical <span class="serif-accent">experience</span>
+          </h2>
+        </div>
+
+        <div class="experience-layout">
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-meta-top">
+                  <span class="mono-badge accent">Internship</span>
+                  <span class="mono-muted">Virtual · 4 Weeks</span>
+                </div>
+                <h3>Web Development Intern</h3>
+                <p class="exp-company">CodSoft</p>
+              </div>
+              <div class="exp-monogram" aria-hidden="true">CS</div>
+            </div>
+
+            <ul class="exp-list">
+              <li>Developed responsive web applications using <strong>HTML5</strong> and <strong>CSS3</strong>.</li>
+              <li>Created interactive and mobile-friendly user interfaces following responsive web design principles.</li>
+              <li>Optimized website layout and performance for improved <strong>accessibility</strong> and <strong>cross-browser compatibility</strong>.</li>
+              <li>Collaborated on practical web development tasks, strengthening frontend engineering and problem-solving skills.</li>
+            </ul>
+
+            <div class="tag-list">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Responsive Design</span>
+              <span>Accessibility</span>
+              <span>Cross-Browser QA</span>
+            </div>
+
+            <div class="exp-repos">
+              <span class="mono-muted">Shipped tasks:</span>
+              <a href="https://github.com/pranavdeore-15/CODSOFT-Task-1" target="_blank" rel="noopener noreferrer" class="repo-pill">Task 1 · Portfolio ↗</a>
+              <a href="https://github.com/pranavdeore-15/CODSOFT-Task-2" target="_blank" rel="noopener noreferrer" class="repo-pill">Task 2 · Landing Page ↗</a>
+              <a href="https://github.com/pranavdeore-15/CODSOFT-Task-3" target="_blank" rel="noopener noreferrer" class="repo-pill">Task 3 · Calculator ↗</a>
+            </div>
+          </article>
+
+          <aside class="next-role-card reveal">
+            <span class="mono-badge">What’s Next</span>
+            <h3>Seeking a collaborative engineering team</h3>
+            <p>
+              I’m actively looking for internships and graduate opportunities where I can
+              contribute to real software products, sharpen my Java and SQL backend craft, and
+              design interfaces people enjoy using.
+            </p>
+            <ul class="target-roles">
+              <li>Software Engineering (Java / Core CS)</li>
+              <li>Database &amp; SQL Development</li>
+              <li>Frontend Engineering &amp; UI/UX Design</li>
+            </ul>
+            <a href="#contact" class="btn btn-primary btn-block">
+              <span>Start a Conversation</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Matrix Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header-split reveal">
+          <div>
+            <span class="section-index">04 — Technical Skills</span>
+            <h2 class="section-title">
+              Tools &amp; <span class="serif-accent">foundations</span>
+            </h2>
+          </div>
+
+          <div class="skill-search-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="search"
+              id="skill-search"
+              placeholder="Filter skills: SQL, Figma, Java..."
+              aria-label="Filter technical skills"
+            />
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <div class="skill-card reveal" data-skill-group>
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{}</span>
+              <h3>Core Languages</h3>
+            </div>
+            <p class="skill-desc">Structured programming and relational querying fundamentals.</p>
+            <div class="skill-chips">
+              <span data-skill="java">Java</span>
+              <span data-skill="sql structured query language">SQL (Structured Query Language)</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-skill-group>
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">∑</span>
+              <h3>Core CS Concepts</h3>
+            </div>
+            <p class="skill-desc">Theoretical foundations behind maintainable, efficient software.</p>
+            <div class="skill-chips">
+              <span data-skill="oops object-oriented programming">Object-Oriented Programming (OOPs)</span>
+              <span data-skill="dsa data structures algorithms">Data Structures &amp; Algorithms (DSA)</span>
+              <span data-skill="dbms database management systems">Database Management Systems (DBMS)</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-skill-group>
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">⌘</span>
+              <h3>Web Development</h3>
+            </div>
+            <p class="skill-desc">Semantic markup and fluid multi-device layouts.</p>
+            <div class="skill-chips">
+              <span data-skill="html html5">HTML5</span>
+              <span data-skill="css css3">CSS3</span>
+              <span data-skill="responsive design">Responsive Design</span>
+              <span data-skill="media queries">Media Queries</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal" data-skill-group>
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">◇</span>
+              <h3>UI/UX Design</h3>
+            </div>
+            <p class="skill-desc">Human-centered workflows from research to clickable prototypes.</p>
+            <div class="skill-chips">
+              <span data-skill="figma">Figma</span>
+              <span data-skill="wireframing">Wireframing</span>
+              <span data-skill="user research">User Research</span>
+              <span data-skill="user flows">User Flows</span>
+              <span data-skill="prototyping">Prototyping</span>
+            </div>
+          </div>
+
+          <div class="skill-card skill-card-wide reveal" data-skill-group>
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">⊞</span>
+              <h3>Tools &amp; Databases</h3>
+            </div>
+            <p class="skill-desc">Everyday environments used to model data, craft interfaces, and ship code.</p>
+            <div class="skill-chips">
+              <span data-skill="mysql">MySQL</span>
+              <span data-skill="postgresql postgres">PostgreSQL</span>
+              <span data-skill="figma">Figma</span>
+              <span data-skill="vs code vscode">VS Code</span>
+            </div>
+          </div>
+        </div>
+
+        <p class="empty-state" id="skills-empty" hidden>
+          No skills match that filter. Try searching for <strong>Java</strong>, <strong>SQL</strong>, <strong>Figma</strong>, or <strong>CSS</strong>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-index">05 — Education</span>
+          <h2 class="section-title">
+            Academic <span class="serif-accent">background</span>
+          </h2>
+        </div>
+
+        <div class="edu-ledger reveal">
+          <article class="edu-row">
+            <div class="edu-year mono">Ongoing</div>
+            <div class="edu-main">
+              <h3>G.H. Raisoni College of Engineering</h3>
+              <p>B.Tech in Computer Science Engineering</p>
+              <small class="edu-location">Nagpur, India</small>
+            </div>
+            <div class="edu-score">
+              <span class="score-pill primary">CGPA 9.0 / 10</span>
+            </div>
+          </article>
+
+          <article class="edu-row">
+            <div class="edu-year mono">2023</div>
+            <div class="edu-main">
+              <h3>S.G. Boys High School &amp; Junior College</h3>
+              <p>Class XII (HSC)</p>
+              <small class="edu-location">Paratwada, India</small>
+            </div>
+            <div class="edu-score">
+              <span class="score-pill">71.83%</span>
+            </div>
+          </article>
+
+          <article class="edu-row">
+            <div class="edu-year mono">2021</div>
+            <div class="edu-main">
+              <h3>Sacred Heart School</h3>
+              <p>Class X (SSC)</p>
+              <small class="edu-location">Paratwada, India</small>
+            </div>
+            <div class="edu-score">
+              <span class="score-pill">92.2%</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-contact" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro reveal">
+            <span class="section-index">06 — Contact</span>
+            <h2 class="contact-title">
+              Let’s build something <span class="serif-accent">thoughtful</span> together.
+            </h2>
+            <p class="contact-sub">
+              Whether you’re hiring for a software engineering, database, or frontend/UI-UX role,
+              or just want to talk about a project — I’d love to connect.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-tile">
+                <div>
+                  <small>Email</small>
+                  <a href="mailto:pranavdeore151104@gmail.com">pranavdeore151104@gmail.com</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="pranavdeore151104@gmail.com"
+                  data-copy-label="Email copied"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <div class="contact-tile">
+                <div>
+                  <small>Phone</small>
+                  <a href="tel:+919028190410">+91 90281 90410</a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-btn"
+                  data-copy="+91 90281 90410"
+                  data-copy-label="Phone number copied"
+                  aria-label="Copy phone number"
+                >
+                  Copy
+                </button>
+              </div>
+
+              <a
+                class="contact-tile contact-tile-link"
+                href="https://www.linkedin.com/in/pranavdeore/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div>
+                  <small>LinkedIn</small>
+                  <span>linkedin.com/in/pranavdeore</span>
+                </div>
+                <span class="tile-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                class="contact-tile contact-tile-link"
+                href="https://github.com/pranavdeore-15"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div>
+                  <small>GitHub</small>
+                  <span>github.com/pranavdeore-15</span>
+                </div>
+                <span class="tile-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a
+                class="contact-tile contact-tile-link"
+                href="https://www.instagram.com/pranavdeore_/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <div>
+                  <small>Instagram</small>
+                  <span>@pranavdeore_</span>
+                </div>
+                <span class="tile-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <div class="contact-tile">
+                <div>
+                  <small>Location</small>
+                  <span>Nagpur, India</span>
+                </div>
+                <span class="mono-muted">IST (UTC+5:30)</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contact-form" novalidate>
+            <h3>Send a quick message</h3>
+            <p class="form-note">
+              Composes an email directly in your default mail client — or copy the draft in one click.
+            </p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="cf-name">Your Name</label>
+                <input type="text" id="cf-name" name="name" placeholder="e.g. Ananya Sharma" required />
+              </div>
+              <div class="field">
+                <label for="cf-email">Your Email</label>
+                <input type="email" id="cf-email" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="cf-subject">Topic / Role</label>
+              <input type="text" id="cf-subject" name="subject" placeholder="Internship opportunity / Project collaboration" required />
+            </div>
+
+            <div class="field">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" name="message" rows="4" placeholder="Hi Pranav, I came across your portfolio and would love to connect about..." required></textarea>
+            </div>
+
+            <p class="form-error" id="form-error" role="alert" hidden></p>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                <span>Open in Email App</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <button type="button" class="btn btn-outline" id="copy-draft-btn">
+                Copy Message
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Pranav Prakash Deore</strong>
+        <span>Nagpur, India · © 2026</span>
+      </div>
+      <div class="footer-social" aria-label="Social media icons">
+        <a href="https://www.linkedin.com/in/pranavdeore/" target="_blank" rel="noopener noreferrer" class="social-icon sm is-linkedin" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+          </svg>
+        </a>
+        <a href="https://github.com/pranavdeore-15" target="_blank" rel="noopener noreferrer" class="social-icon sm is-github" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+          </svg>
+        </a>
+        <a href="https://www.instagram.com/pranavdeore_/" target="_blank" rel="noopener noreferrer" class="social-icon sm is-instagram" aria-label="Instagram" title="Instagram (@pranavdeore_)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+          </svg>
+        </a>
+        <a href="mailto:pranavdeore151104@gmail.com" class="social-icon sm is-email" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </a>
+      </div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <button type="button" class="footer-link-btn" data-open-resume>Resume</button>
+      </nav>
+      <a href="#top" class="back-top" aria-label="Back to top">
+        <span>Top</span>
+        <span aria-hidden="true">↑</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" hidden role="dialog" aria-modal="true" aria-labelledby="project-modal-title">
+    <div class="modal-panel modal-panel-lg">
+      <div class="modal-header">
+        <div>
+          <span class="mono-badge" id="project-modal-eyebrow">Case Study</span>
+          <h2 id="project-modal-title">Project Title</h2>
+        </div>
+        <button type="button" class="icon-btn modal-close" data-close-modal aria-label="Close case study">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="project-modal-body">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable Resume Preview Modal -->
+  <div class="modal-backdrop" id="resume-modal" hidden role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-panel modal-panel-resume">
+      <div class="modal-header no-print">
+        <div>
+          <span class="mono-badge">Formatted Resume</span>
+          <h2 id="resume-modal-title">Pranav Prakash Deore — CV</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="print-resume-btn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9"></polyline>
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+              <rect x="6" y="14" width="12" height="8"></rect>
+            </svg>
+            <span>Print / Save PDF</span>
+          </button>
+          <button type="button" class="icon-btn modal-close" data-close-modal aria-label="Close resume preview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="resume-sheet" id="resume-sheet">
+        <header class="rs-header">
+          <h1>PRANAV PRAKASH DEORE</h1>
+          <p>
+            Nagpur, India &nbsp;—&nbsp; +91 90281 90410 &nbsp;—&nbsp;
+            <a href="mailto:pranavdeore151104@gmail.com">pranavdeore151104@gmail.com</a>
+            <br />
+            <a href="https://www.linkedin.com/in/pranavdeore/" target="_blank" rel="noopener noreferrer">linkedin.com/in/pranavdeore</a>
+            &nbsp;—&nbsp;
+            <a href="https://github.com/pranavdeore-15" target="_blank" rel="noopener noreferrer">github.com/pranavdeore-15</a>
+          </p>
+        </header>
+
+        <section class="rs-section">
+          <h2>CAREER OBJECTIVE</h2>
+          <p>
+            An adaptable engineering student passionate about building digital products that look
+            great and run smoothly. I combine strong foundational skills in Java and relational
+            databases with a keen eye for UI/UX design. Eager to solve complex software problems
+            and grow within a collaborative, fast-paced corporate workspace.
+          </p>
+        </section>
+
+        <section class="rs-section">
+          <h2>EDUCATION</h2>
+          <div class="rs-row">
+            <div><strong>G.H. Raisoni College of Engineering</strong><br /><em>B.Tech in Computer Science Engineering (CGPA: 9.0/10)</em></div>
+            <div class="rs-right">Nagpur, India</div>
+          </div>
+          <div class="rs-row">
+            <div><strong>S.G. Boys High School &amp; Junior College</strong><br /><em>Class XII (HSC) (Percentage: 71.83%)</em></div>
+            <div class="rs-right">2023<br />Paratwada, India</div>
+          </div>
+          <div class="rs-row">
+            <div><strong>Sacred Heart School</strong><br /><em>Class X (SSC) (Percentage: 92.2%)</em></div>
+            <div class="rs-right">2021<br />Paratwada, India</div>
+          </div>
+        </section>
+
+        <section class="rs-section">
+          <h2>TECHNICAL SKILLS</h2>
+          <ul class="rs-compact-list">
+            <li><strong>Core Languages:</strong> Java, SQL (Structured Query Language)</li>
+            <li><strong>Core CS Concepts:</strong> Object-Oriented Programming (OOPs), Data Structures &amp; Algorithms (DSA), Database Management Systems (DBMS)</li>
+            <li><strong>Web Development:</strong> HTML, CSS, Responsive Design, Media Queries</li>
+            <li><strong>UI/UX Design:</strong> Figma, Wireframing, User Research, User Flows, Prototyping</li>
+            <li><strong>Tools:</strong> MySQL, PostgreSQL, Figma, VS Code</li>
+          </ul>
+        </section>
+
+        <section class="rs-section">
+          <h2>INTERNSHIP &amp; PRACTICAL EXPERIENCE</h2>
+          <div class="rs-row">
+            <div><strong>CodSoft</strong> — <em>Web Development Intern (4 Weeks)</em></div>
+            <div class="rs-right">Virtual Internship</div>
+          </div>
+          <ul class="rs-bullets">
+            <li>Developed responsive web applications using HTML5 and CSS3.</li>
+            <li>Created interactive and mobile-friendly user interfaces following responsive web design principles.</li>
+            <li>Optimized website layout and performance for improved accessibility and cross-browser compatibility.</li>
+            <li>Collaborated on practical web development tasks, strengthening frontend development and problem-solving skills.</li>
+          </ul>
+        </section>
+
+        <section class="rs-section">
+          <h2>PROJECTS</h2>
+          <div class="rs-project">
+            <strong>Crop Harvest Estimation using Hybrid Ensemble</strong>
+            <ul class="rs-bullets">
+              <li>Built a crop harvest prediction model using Linear Regression, Random Forest, and XGBoost with weighted ensemble learning.</li>
+              <li>Preprocessed and optimized agricultural data using data cleaning and feature engineering.</li>
+              <li>Used SHAP and LIME for explainable predictions and evaluated performance using MAE, RMSE, and R².</li>
+            </ul>
+          </div>
+          <div class="rs-project">
+            <strong>Hotel Management System</strong> — <em>Relational Database &amp; SQL Design</em>
+            <ul class="rs-bullets">
+              <li>Designed a robust relational database schema to manage room allocations, guest bookings, billing transactions, and staff scheduling.</li>
+              <li>Implemented strict data integrity constraints using Primary Keys, Foreign Keys, and cascading operations to eliminate data redundancy across 6+ intersecting tables.</li>
+              <li>Optimized complex retrieval workflows by writing advanced multi-table JOIN queries, aggregation functions, and custom indexes to maximize transaction speeds.</li>
+            </ul>
+          </div>
+          <div class="rs-project">
+            <strong>Personal Portfolio Website</strong> — <em>Responsive Frontend Development</em>
+            <ul class="rs-bullets">
+              <li>Designed and developed a responsive personal portfolio website utilizing HTML5 and CSS3 to showcase academic technical projects.</li>
+              <li>Implemented custom media queries to guarantee seamless mobile, tablet, and desktop viewport compatibility.</li>
+              <li>Integrated user-centric UI/UX design layouts to maximize usability and profile discovery.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="rs-section">
+          <h2>SOFT SKILLS</h2>
+          <p>
+            Analytical &amp; Technical Problem-Solving — Effective Verbal &amp; Written Communication
+            — Attention to Detail &amp; Structural Accuracy — Team Collaboration &amp; Agile Adaptability
+          </p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
